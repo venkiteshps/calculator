@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./index.css">
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+</head>
+
+<body>
+    <div class="frame">
+        <!-- display start -->
+        <div class="display">
+            <input class="input" type="text" id="result" placeholder="0">
+
+        </div>
+        <!-- display end -->
+
+        <!-- first row buttons start -->
+        <div class="frow">
+
+            <button class="frowbutton" onclick="clearBox()">AC</button>
+            <button class="frowbutton">%</button>
+            <button class="frowbutton" onclick="removeLast()"><i class="fa-solid fa-delete-left"></i></button>
+
+        </div>
+        <!-- first row buttons end -->
+
+        <!-- numbers start -->
+         <div class="grid">
+
+            <button class="grid-item" onclick="displayNum(1)" >1</button>
+            <button class="grid-item" onclick="displayNum(2)">2</button>
+            <button class="grid-item" onclick="displayNum(3)">3</button>
+            <button class="grid-item-r" onclick="displayNum('+')">+</button>
+            <button class="grid-item" onclick="displayNum(4)">4</button>
+            <button class="grid-item" onclick="displayNum(5)">5</button>
+            <button class="grid-item" onclick="displayNum(6)">6</button>
+            <button class="grid-item-r" onclick="displayNum('-')">-</button>
+            <button class="grid-item" onclick="displayNum(7)">7</button>
+            <button class="grid-item" onclick="displayNum(8)">8</button>
+            <button class="grid-item" onclick="displayNum(9)">9</button>
+            <button class="grid-item-r" onclick="displayNum('*')">*</button>
+            <button class="grid-item-r" onclick="displayNum('.')">.</button>
+            <button class="grid-item" onclick="displayNum(0)">0</button>
+            <button class="grid-item-r" onclick="displayNum('/')">/</button>
+            <button class="grid-item-r" onclick="evaluateVal()">=</button>
+
+         </div>
+
+        <!-- numbers end -->
+
+
+    </div>
+
+
+</body>
+<!-- javascript -->
+         <script src="./calculator.js"></script>
+
+</html>
